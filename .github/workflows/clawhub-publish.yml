@@ -72,6 +72,7 @@ jobs:
       family: code-plugin
       source_repo: ${{ github.repository }}
       source_commit: ${{ needs.pack.outputs.commit }}
-      source_ref: ${{ github.ref_name }}
+      # No source_ref: the reusable workflow then sends the full GITHUB_REF (refs/tags/v<version>),
+      # which is what ClawHub authorizes; the bare tag name is refused.
       dry_run: ${{ inputs.dry_run }}
       publication_timeout_minutes: 40
