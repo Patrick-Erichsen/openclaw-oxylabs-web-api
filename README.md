@@ -50,7 +50,7 @@ incomplete come back as Markdown.
 ## Install
 
 ```bash
-openclaw plugins install clawhub:openclaw-oxylabs-web-api
+openclaw plugins install clawhub:@oxylabs/openclaw-oxylabs-web-api
 ```
 
 The plugin is published on [ClawHub](https://clawhub.ai/oxylabs) by Oxylabs. OpenClaw asks you to accept the plugin's capabilities (it makes network requests to `webapi.oxylabs.io`). In scripts, add `--accept-capabilities`.
@@ -175,7 +175,7 @@ third-party fetch providers at all; there `web_fetch` always fetches directly.
 ### Why does OpenClaw ask for `--force` when installing?
 
 Only for the npm install: a plugin installed straight from npm is outside ClawHub's review. Install
-from ClawHub (`clawhub:openclaw-oxylabs-web-api`) instead. Either way, OpenClaw asks you to accept
+from ClawHub (`clawhub:@oxylabs/openclaw-oxylabs-web-api`) instead. Either way, OpenClaw asks you to accept
 the plugin's one capability: network requests to `webapi.oxylabs.io`. In scripts, add
 `--accept-capabilities`.
 

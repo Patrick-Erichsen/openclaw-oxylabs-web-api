@@ -65,7 +65,7 @@ jobs:
 
       - name: Install the plugin from ClawHub (no --force)
         if: ${{ env.SOURCE == 'clawhub' }}
-        run: openclaw plugins install clawhub:openclaw-oxylabs-web-api --accept-capabilities < /dev/null
+        run: openclaw plugins install clawhub:@oxylabs/openclaw-oxylabs-web-api --accept-capabilities < /dev/null
 
       - name: Select Oxylabs for web search and fetch
         run: |
