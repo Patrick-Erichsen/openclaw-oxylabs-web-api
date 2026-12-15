@@ -1,6 +1,6 @@
 {
   "name": "openclaw-oxylabs-web-api",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "OpenClaw web_search and web_fetch provider powered by the Oxylabs Web API: geo-targeted search and scraping of JavaScript-heavy and complex pages.",
   "license": "MIT",
   "type": "module",

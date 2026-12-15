@@ -233,7 +233,7 @@ To try a local build in OpenClaw:
 
 ```bash
 npm pack --pack-destination /tmp
-openclaw plugins install npm-pack:/tmp/openclaw-oxylabs-web-api-0.1.4.tgz --force --accept-capabilities
+openclaw plugins install npm-pack:/tmp/openclaw-oxylabs-web-api-0.1.5.tgz --force --accept-capabilities
 openclaw plugins inspect oxylabs --runtime --json
 ```
 

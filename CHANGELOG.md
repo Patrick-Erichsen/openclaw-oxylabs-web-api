@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- README: install from ClawHub by the owner-scoped name, `clawhub:@oxylabs/openclaw-oxylabs-web-api`. No code changes.
+
 ## 0.1.4
 
 - README: the Discord links are replaced with Oxylabs on X. No code changes.
