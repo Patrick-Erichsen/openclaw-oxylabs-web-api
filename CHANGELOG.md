@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- README: the Discord links are replaced with Oxylabs on X. No code changes.
+
 ## 0.1.3
 
 - Wording in the README, the package description and the fetch provider's hint, following Oxylabs' external communication guidelines. No code changes.

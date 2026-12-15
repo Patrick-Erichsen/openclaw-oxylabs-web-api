@@ -6,7 +6,7 @@
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=openclaw-oxylabs-web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
   <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=openclaw-oxylabs-web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=openclaw-oxylabs-web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
-  <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
+  <a href="https://x.com/Oxylabs_io"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
@@ -213,7 +213,7 @@ Other AI agent integrations: [Oxylabs MCP server](https://github.com/oxylabs/oxy
 
 If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io),
 through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=openclaw-oxylabs-web-api&groupid=877),
-or join our [Discord community](https://discord.gg/Pds3gBmKMH). Bugs and feature requests for this
+or follow us on [X](https://x.com/Oxylabs_io). Bugs and feature requests for this
 plugin belong in [GitHub issues](https://github.com/oxylabs/openclaw-oxylabs-web-api/issues). You
 can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on
 [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account
@@ -233,7 +233,7 @@ To try a local build in OpenClaw:
 
 ```bash
 npm pack --pack-destination /tmp
-openclaw plugins install npm-pack:/tmp/openclaw-oxylabs-web-api-0.1.3.tgz --force --accept-capabilities
+openclaw plugins install npm-pack:/tmp/openclaw-oxylabs-web-api-0.1.4.tgz --force --accept-capabilities
 openclaw plugins inspect oxylabs --runtime --json
 ```
 
